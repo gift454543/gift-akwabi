@@ -148,13 +148,22 @@
       submitButton.textContent = "Sending...";
       formStatus.textContent = "";
 
-      // Frontend-only demo: connect Formspree by posting this form to its endpoint, or EmailJS with its sendForm API.
-      window.setTimeout(function () {
+      // Formspree handles delivery without a custom backend; replace the form action to use another provider later.
+      fetch(contactForm.action, {
+        method: "POST",
+        body: new FormData(contactForm),
+        headers: { Accept: "application/json" }
+      }).then(function (response) {
+        if (!response.ok) throw new Error("Form submission failed");
+
         contactForm.reset();
+        formStatus.textContent = "Thanks — your message has been sent successfully.";
+      }).catch(function () {
+        formStatus.textContent = "Sorry, your message could not be sent. Please email me directly.";
+      }).finally(function () {
         submitButton.disabled = false;
         submitButton.textContent = "Send message";
-        formStatus.textContent = "Thanks — your message has been sent successfully.";
-      }, 800);
+      });
     });
   }
 }());
