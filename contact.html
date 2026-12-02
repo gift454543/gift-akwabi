@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact developer Gift Akwabi.">
+  <title>Contact | Gift Akwabi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Gift<span>.</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a class="active" href="contact.html" aria-current="page">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container contact-page">
+    <div class="contact-heading">
+      <p class="eyebrow">Contact</p>
+      <h1 class="page-title">Let’s make something useful.</h1>
+      <p class="page-intro">Have a project in mind or want to say hello? I’d be glad to hear from you.</p>
+    </div>
+    <div class="contact-layout">
+      <section aria-labelledby="contact-info-title">
+        <h2 id="contact-info-title" class="visually-hidden">Contact information</h2>
+        <div class="contact-cards">
+          <a class="contact-card" href="mailto:hello@giftakwabi.com"><span>Email</span><strong>hello@giftakwabi.com</strong></a>
+          <a class="contact-card" href="tel:+254700000000"><span>Phone</span><strong>+254 700 000 000</strong></a>
+          <div class="contact-card"><span>Location</span><strong>Nairobi, Kenya</strong></div>
+        </div>
+      </section>
+
+      <section class="contact-form-panel" aria-labelledby="message-title">
+        <h2 id="message-title">Send a message</h2>
+        <form data-contact-form>
+          <div class="form-field"><label for="contact-name">Name</label><input id="contact-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="form-field"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="form-field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="6" required></textarea></div>
+          <button class="button button-primary" type="submit" data-submit-button>Send message</button>
+          <p class="form-status" data-form-status aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-content"><p>© <span id="year"></span> Gift Akwabi</p><a href="contact.html">Let’s work together <span>↗</span></a></div></footer>
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>

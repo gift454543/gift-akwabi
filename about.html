@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn more about Gift Akwabi, a developer creating useful digital experiences.">
+  <title>About | Gift Akwabi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Gift<span>.</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html" aria-current="page">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container about-page">
+    <div class="about-layout">
+      <aside class="about-profile">
+        <figure><img src="assets/images/gift-akwabi.jpeg" alt="Stylized profile illustration for Gift Akwabi" width="520" height="620"></figure>
+        <p class="profile-caption">Developer, lifelong learner, and community builder.</p>
+      </aside>
+
+      <div class="about-copy">
+        <header class="about-intro">
+          <p class="eyebrow">About me</p>
+          <h1 class="page-title">Curious by nature. Intentional by practice.</h1>
+          <p>I’m Gift Akwabi, a developer who enjoys turning thoughtful ideas into digital experiences that feel clear, useful, and human.</p>
+        </header>
+
+        <section class="about-section" aria-labelledby="journey-title">
+          <h2 id="journey-title">My Journey</h2>
+          <p>My path into technology began with a curiosity about how the things we use every day are made. That curiosity grew into a love for building on the web: listening closely, solving practical problems, and refining the details that make an experience feel effortless.</p>
+        </section>
+
+        <section class="about-section" aria-labelledby="experience-title">
+          <h2 id="experience-title">Experience &amp; Education</h2>
+          <div class="experience-list">
+            <article class="experience-card"><p class="experience-year">2023 — Present</p><div><h3>Independent Developer</h3><p>Creating thoughtful websites and digital products for people and teams with ambitious ideas.</p></div></article>
+            <article class="experience-card"><p class="experience-year">2021 — 2023</p><div><h3>Frontend Developer</h3><p>Built responsive interfaces and collaborated with designers to bring product ideas to life.</p></div></article>
+          </div>
+          <div class="degree-grid" aria-label="Education">
+            <article class="degree-card"><p class="experience-year">Education</p><h3>BSc, Computer Science</h3><p>A foundation in systems thinking, software development, and continuous learning.</p></article>
+            <article class="degree-card"><p class="experience-year">Focus</p><h3>Web Development</h3><p>Designing accessible, responsive interfaces that make technology easier to use.</p></article>
+          </div>
+        </section>
+
+        <section class="about-section" aria-labelledby="community-title">
+          <h2 id="community-title">Community &amp; Leadership</h2>
+          <p>I believe the best work grows in community. I make time to share what I’m learning, support emerging makers, and contribute to spaces where people can ask better questions and build with more confidence.</p>
+          <div class="about-carousel" data-carousel aria-roledescription="carousel" aria-label="Community moments">
+            <div class="carousel-viewport">
+              <figure class="carousel-slide is-active"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People collaborating around a table"><figcaption>Making room for ideas to grow together.</figcaption></figure>
+              <figure class="carousel-slide"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Friends smiling together outdoors"><figcaption>Building connections beyond the screen.</figcaption></figure>
+              <figure class="carousel-slide"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Team sharing ideas in a workshop"><figcaption>Sharing knowledge and learning in public.</figcaption></figure>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-button" type="button" data-carousel-prev aria-label="Previous slide">← <span>Previous</span></button>
+              <p aria-live="polite"><span data-carousel-current>1</span> / 3</p>
+              <button class="carousel-button" type="button" data-carousel-next aria-label="Next slide"><span>Next</span> →</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-content"><p>© <span id="year"></span> Gift Akwabi</p><a href="contact.html">Let’s work together <span>↗</span></a></div></footer>
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>
