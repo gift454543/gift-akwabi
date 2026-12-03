@@ -186,10 +186,10 @@ a.contact-card:hover { border-color: var(--accent); box-shadow: 0 15px 35px rgb(
   .nav-links { gap: 1rem; }
   .navbar:has(#primary-menu) { position: relative; }
   .nav-actions button[aria-controls] { display: inline-flex; }
-  #primary-menu { position: fixed; inset: 0; display: none; flex-direction: column; justify-content: center; gap: 2.5rem; padding: 2rem; background: var(--bg-color); opacity: 0; z-index: 30; }
-  #primary-menu.is-open { display: flex; opacity: 1; }
-  #primary-menu a { color: var(--text-muted); font-size: 2rem; font-weight: 700; }
-  #primary-menu a:hover, #primary-menu a.active { color: var(--text-main); transform: translateX(10px); }
+  #primary-menu { position: absolute; top: calc(100% + .5rem); right: 0; display: none; flex-direction: column; width: min(280px, calc(100vw - 2rem)); gap: .25rem; padding: .75rem; border: 1px solid var(--nav-border); border-radius: 14px; background: var(--bg-color); box-shadow: 0 12px 30px rgb(0 0 0 / 12%); z-index: 30; }
+  #primary-menu.is-open { display: flex; }
+  #primary-menu a { padding: .7rem .85rem; border-radius: 9px; color: var(--text-muted); font-size: 1rem; font-weight: 600; }
+  #primary-menu a:hover, #primary-menu a.active { color: var(--text-main); background: var(--btn-sec-hover); }
   .nav-actions { position: relative; z-index: 31; }
   .nav-actions button[aria-controls].is-open span::after { content: "×"; }
   .page-content, .contact-page, .about-page { margin-block: 2rem; padding-block: 4rem; }
